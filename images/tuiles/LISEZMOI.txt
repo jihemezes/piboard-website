@@ -1,44 +1,45 @@
 Captures d'ecran des tuiles / Tile screenshots
-Deposez ici deux images par tuile, au format JPEG, ratio 16:10 conseille (ex. 1280x800).
+Deposez ici une ou deux images par tuile (JPG, PNG ou WebP), de n'importe quelle forme : elles ne sont jamais recadrees,
+la mise en page du popup s'adapte a leur format (portrait, carre, paysage, bandeau).
 Le popup du catalogue les affiche automatiquement ; tant qu'un fichier manque, un emplacement vide le signale.
-Drop two JPEG images per tile here, 16:10 recommended. The catalogue popup picks them up automatically.
+Drop one or two images per tile (JPG, PNG or WebP), any shape: they are never cropped, the popup layout adapts to them.
 
-weather-1.jpg, weather-2.jpg
-radar-1.jpg, radar-2.jpg
-airquality-1.jpg, airquality-2.jpg
-astronomy-1.jpg, astronomy-2.jpg
-rss-1.jpg, rss-2.jpg
-webview-1.jpg, webview-2.jpg
-crypto-1.jpg, crypto-2.jpg
-stocks-1.jpg, stocks-2.jpg
-traffic-1.jpg, traffic-2.jpg
-commute-1.jpg, commute-2.jpg
-planes-1.jpg, planes-2.jpg
-tempo-1.jpg, tempo-2.jpg
-homeassistant-1.jpg, homeassistant-2.jpg
-bambu-1.jpg, bambu-2.jpg
-calendar-1.jpg, calendar-2.jpg
-mailbox-1.jpg, mailbox-2.jpg
-notes-1.jpg, notes-2.jpg
-teleprog-1.jpg, teleprog-2.jpg
-iptv-1.jpg, iptv-2.jpg
-iptvrec-1.jpg, iptvrec-2.jpg
-youtube-1.jpg, youtube-2.jpg
-slideshow-1.jpg, slideshow-2.jpg
-f1-1.jpg, f1-2.jpg
-motogp-1.jpg, motogp-2.jpg
-circuit-1.jpg, circuit-2.jpg
-motorsport-1.jpg, motorsport-2.jpg
-sportscore-1.jpg, sportscore-2.jpg
-standings-1.jpg, standings-2.jpg
-system-1.jpg, system-2.jpg
-speedtest-1.jpg, speedtest-2.jpg
-networkscan-1.jpg, networkscan-2.jpg
-hostwatch-1.jpg, hostwatch-2.jpg
-servicestatus-1.jpg, servicestatus-2.jpg
-aiusage-1.jpg, aiusage-2.jpg
-text-1.jpg, text-2.jpg
-image-1.jpg, image-2.jpg
-clock-1.jpg, clock-2.jpg
-countdown-1.jpg, countdown-2.jpg
-quote-1.jpg, quote-2.jpg
+weather-1, weather-2
+radar-1, radar-2
+airquality-1, airquality-2
+astronomy-1, astronomy-2
+rss-1, rss-2
+webview-1, webview-2
+crypto-1, crypto-2
+stocks-1, stocks-2
+traffic-1, traffic-2
+commute-1, commute-2
+planes-1, planes-2
+tempo-1, tempo-2
+homeassistant-1, homeassistant-2
+bambu-1, bambu-2
+calendar-1, calendar-2
+mailbox-1, mailbox-2
+notes-1, notes-2
+teleprog-1, teleprog-2
+iptv-1, iptv-2
+iptvrec-1, iptvrec-2
+youtube-1, youtube-2
+slideshow-1, slideshow-2
+f1-1, f1-2
+motogp-1, motogp-2
+circuit-1, circuit-2
+motorsport-1, motorsport-2
+sportscore-1, sportscore-2
+standings-1, standings-2
+system-1, system-2
+speedtest-1, speedtest-2
+networkscan-1, networkscan-2
+hostwatch-1, hostwatch-2
+servicestatus-1, servicestatus-2
+aiusage-1, aiusage-2
+text-1, text-2
+image-1, image-2
+clock-1, clock-2
+countdown-1, countdown-2
+quote-1, quote-2

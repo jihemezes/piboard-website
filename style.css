@@ -16,8 +16,14 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .modal-fam{font-family:'IBM Plex Mono',Consolas,monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .modal-box h2{margin:4px 0 0;font-family:'Bricolage Grotesque','Trebuchet MS',sans-serif;font-weight:700;font-size:clamp(28px,4vw,38px);line-height:1.1;color:#fff}
 .modal-x{flex:0 0 44px;width:44px;height:44px;border:1px solid #3a4348;border-radius:6px;background:#0f1214;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.modal-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px}
-.modal-shots img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;border:1px solid #2a3237;display:block}
+.modal-body{display:grid;grid-template-columns:minmax(0,1fr);gap:20px 24px;align-items:start}
+.modal-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px;align-items:start}
+.modal-shots img{display:block;justify-self:center;width:100%;height:auto;max-height:72vh;object-fit:contain;border-radius:8px;border:1px solid #2a3237;background:#0f1214}
+.modal-box.is-side{max-width:980px}.modal-box.is-side .modal-body{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.modal-box.is-side .modal-shots{grid-template-columns:minmax(0,1fr)}
+.modal-box.is-square{max-width:940px}.modal-box.is-square .modal-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.modal-box.is-square .modal-shots{grid-template-columns:minmax(0,1fr)}
+.modal-box.is-wide{max-width:980px}.modal-box.is-wide .modal-shots{grid-template-columns:minmax(0,1fr)}
+.modal-box.is-landscape{max-width:900px}.modal-box.is-single .modal-shots{grid-template-columns:minmax(0,1fr)}
+@media (max-width:700px){.modal-box.is-side .modal-body,.modal-box.is-square .modal-body{grid-template-columns:minmax(0,1fr)}.modal-box.is-side .modal-shots img{max-height:60vh;width:auto;max-width:100%;margin:0 auto}}
 .shot-missing{aspect-ratio:16/10;border:1px dashed #4a555b;border-radius:8px;background:#0f1214;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;box-sizing:border-box;font-family:'IBM Plex Mono',Consolas,monospace;font-size:13px;color:#9aa3a8;word-break:break-word}
 .modal-text{display:flex;flex-direction:column;gap:12px}
 .modal-text p{margin:0;color:#d3d9dc;text-wrap:pretty}
